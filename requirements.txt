@@ -1,0 +1,13 @@
+# Glint & Gaze System — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# Core vision & compute
+opencv-python>=4.8.0
+numpy>=1.24.0
+mediapipe>=0.10.0
+
+# Deep learning (optional but needed for CNN/LSTM modes)
+tensorflow>=2.14.0      # or tensorflow-cpu for non-GPU machines
+
+# Utilities
+tqdm>=4.65.0            # progress bars in train.py

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.env/
+
+# Trained models (large binary files — train locally)
+models/
+
+# Dataset (download via prepare_data.py)
+data/
+
+# Scan outputs (personal data)
+eye_report_*.txt
+snapshot_*.png
+
+# Temp/debug files
+crash.log
+training.log
+test_mp_tasks.py
+test_face.py
+test_face.jpg
+catch_crash.py
+face_landmarker.task
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+Thumbs.db
+.DS_Store
