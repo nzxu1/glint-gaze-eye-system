@@ -12,7 +12,7 @@ Draws a real-time heads-up display (HUD) onto the webcam frame, showing:
 from __future__ import annotations
 import cv2
 import numpy as np
-import config
+from . import config
 
 
 # ── Fonts & sizes ──────────────────────────────────────────────────────────

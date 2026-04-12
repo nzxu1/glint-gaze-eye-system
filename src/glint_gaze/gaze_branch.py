@@ -31,7 +31,7 @@ try:
 except ImportError:
     _TF_AVAILABLE = False
 
-import config
+from . import config
 
 # ─── LSTM Model ────────────────────────────────────────────────────────────
 

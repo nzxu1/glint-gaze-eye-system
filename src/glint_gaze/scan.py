@@ -21,8 +21,8 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-import config
-from glint_branch import GlintBranch
+from . import config
+from .glint_branch import GlintBranch
 from gaze_branch  import GazeBranch
 from fusion       import FusionEngine
 from report       import ReportRenderer

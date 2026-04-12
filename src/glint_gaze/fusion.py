@@ -14,7 +14,7 @@ Conditions modelled
 
 from __future__ import annotations
 import numpy as np
-import config
+from . import config
 
 
 class ExponentialSmoother:
